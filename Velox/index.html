@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>VELOX MOTORS — Автосалон</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#">VELOX<span>.</span></a>
+  <nav>
+    <a href="#catalog">Автомобили</a><a href="#services">Услуги</a><a href="#about">О нас</a>
+  </nav>
+  <button class="outline" id="openContact">Связаться</button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <p class="tag">PREMIUM AUTOMOTIVE</p>
+    <h1>Автомобили,<br><i>которые выбирают.</i></h1>
+    <p class="hero-text">Новые и проверенные автомобили премиального класса. Прозрачная история, профессиональный сервис и индивидуальный подход.</p>
+    <a class="btn" href="#catalog">Смотреть автомобили <b>→</b></a>
+  </div>
+  <div class="hero-stat"><b>250+</b><span>автомобилей<br>в наличии</span></div>
+</section>
+
+<section class="quick-search">
+  <div><label>Марка</label><select id="brand"><option value="">Любая марка</option><option>BMW</option><option>Mercedes-Benz</option><option>Porsche</option><option>Audi</option><option>Toyota</option></select></div>
+  <div><label>Цена до</label><select id="price"><option value="999999">$ Любая</option><option value="30000">30 000 $</option><option value="60000">60 000 $</option><option value="100000">100 000 $</option><option value="200000">200 000 $</option></select></div>
+  <button class="btn" id="searchBtn">Найти автомобиль →</button>
+</section>
+
+<section id="catalog" class="catalog">
+  <div class="section-top"><div><p class="tag">В НАЛИЧИИ</p><h2>Выберите свой<br><i>следующий автомобиль.</i></h2></div><div class="view-buttons"><button class="active">Все</button><button>Новые</button><button>С пробегом</button></div></div>
+  <div class="cars" id="cars"></div>
+</section>
+
+<section id="services" class="services">
+ <div><p class="tag">VELOX SERVICE</p><h2>Больше, чем<br><i>продажа автомобиля.</i></h2></div>
+ <div class="service-list">
+   <article><span>01</span><h3>Trade-in</h3><p>Оценим ваш автомобиль и зачтём его стоимость при покупке нового.</p></article>
+   <article><span>02</span><h3>Финансирование</h3><p>Подберём удобный вариант покупки и поможем оформить документы.</p></article>
+   <article><span>03</span><h3>Проверка</h3><p>Каждый автомобиль проходит комплексную техническую диагностику.</p></article>
+   <article><span>04</span><h3>Доставка</h3><p>Организуем доставку автомобиля в удобное для вас место.</p></article>
+ </div>
+</section>
+
+<section id="about" class="about"><div class="number">10</div><div><p class="tag">С 2016 ГОДА</p><h2>Десять лет<br><i>движения вперёд.</i></h2><p>VELOX MOTORS — современный автосалон для тех, кто ценит автомобили и своё время. Мы создаём понятный и честный процесс покупки.</p><button class="outline" id="aboutBtn">Узнать больше →</button></div></section>
+
+<section class="cta"><p class="tag">НАЧНИТЕ СЕГОДНЯ</p><h2>Не нашли<br><i>нужный автомобиль?</i></h2><p>Оставьте заявку — мы поможем подобрать подходящий вариант.</p><button class="btn" id="ctaContact">Оставить заявку →</button></section>
+</main>
+
+<footer><a class="logo" href="#">VELOX<span>.</span></a><p>© 2026 VELOX MOTORS. ALL RIGHTS RESERVED.</p><p>PREMIUM AUTOMOTIVE EXPERIENCE</p></footer>
+
+<div class="modal" id="modal"><div class="modal-box"><button class="close">×</button><div id="modalContent"></div></div></div>
+<script src="script.js"></script>
+</body>
+</html>

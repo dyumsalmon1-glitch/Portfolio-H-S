@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AUTO ELITE — премиальный автосалон. Новые и проверенные автомобили.">
+  <title>AUTO ELITE — Премиальный автосалон</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-loader"><div class="loader-logo">AUTO <span>ELITE</span></div></div>
+
+  <header class="header">
+    <a href="#" class="logo">AUTO <span>ELITE</span></a>
+    <nav class="nav">
+      <a href="#catalog">Автомобили</a>
+      <a href="#services">Услуги</a>
+      <a href="#about">О нас</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="header-btn" data-modal="callback">Получить консультацию</button>
+    <button class="burger" aria-label="Меню">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">ПРЕМИАЛЬНЫЙ АВТОСАЛОН · ХУДЖАНД</p>
+        <h1>Ваш следующий<br><span>автомобиль.</span></h1>
+        <p class="hero-text">Подбираем автомобили, которые соответствуют вашему стилю, характеру и образу жизни.</p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-primary">Смотреть автомобили <b>↗</b></a>
+          <button class="btn btn-ghost" data-modal="callback">Записаться на тест-драйв</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>150+</strong><span>автомобилей</span></div>
+          <div><strong>8 лет</strong><span>на рынке</span></div>
+          <div><strong>24/7</strong><span>поддержка</span></div>
+        </div>
+      </div>
+      <div class="hero-scroll">SCROLL <span></span></div>
+    </section>
+
+    <section class="brands">
+      <span>BMW</span><span>MERCEDES-BENZ</span><span>TOYOTA</span><span>LEXUS</span><span>PORSCHE</span><span>RANGE ROVER</span>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">01 / КАТАЛОГ</p>
+          <h2>Автомобили<br><em>в наличии.</em></h2>
+        </div>
+        <p class="section-description">Выбирайте среди тщательно отобранных автомобилей. Все машины проходят техническую проверку перед продажей.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">Все</button>
+        <button class="filter" data-filter="bmw">BMW</button>
+        <button class="filter" data-filter="mercedes">Mercedes</button>
+        <button class="filter" data-filter="toyota">Toyota</button>
+        <button class="filter" data-filter="lexus">Lexus</button>
+        <label class="price-filter">До $ <input id="priceRange" type="range" min="20000" max="150000" value="150000" step="5000"><output id="priceValue">$150 000</output></label>
+      </div>
+
+      <div class="cars-grid">
+        <article class="car-card" data-brand="bmw" data-price="85000">
+          <div class="car-image image-bmw"><span class="badge">NEW</span><span class="stock">В наличии</span></div>
+          <div class="car-info"><p>BMW · 2025</p><h3>M5 Competition</h3><div class="specs"><span>4.4 V8</span><span>625 л.с.</span><span>AWD</span></div><div class="car-bottom"><strong>$85 000</strong><button data-modal="car" data-car="BMW M5 Competition">Подробнее ↗</button></div></div>
+        </article>
+
+        <article class="car-card" data-brand="mercedes" data-price="112000">
+          <div class="car-image image-amg"><span class="badge">TOP</span><span class="stock">В наличии</span></div>
+          <div class="car-info"><p>MERCEDES-BENZ · 2025</p><h3>AMG GT 63 S</h3><div class="specs"><span>4.0 V8</span><span>816 л.с.</span><span>4MATIC+</span></div><div class="car-bottom"><strong>$112 000</strong><button data-modal="car" data-car="Mercedes-AMG GT 63 S">Подробнее ↗</button></div></div>
+        </article>
+
+        <article class="car-card" data-brand="toyota" data-price="58000">
+          <div class="car-image image-land"><span class="badge">POPULAR</span><span class="stock">В наличии</span></div>
+          <div class="car-info"><p>TOYOTA · 2025</p><h3>Land Cruiser 300</h3><div class="specs"><span>3.5 V6</span><span>415 л.с.</span><span>4WD</span></div><div class="car-bottom"><strong>$58 000</strong><button data-modal="car" data-car="Toyota Land Cruiser 300">Подробнее ↗</button></div></div>
+        </article>
+
+        <article class="car-card" data-brand="lexus" data-price="79000">
+          <div class="car-image image-lexus"><span class="badge">NEW</span><span class="stock">В наличии</span></div>
+          <div class="car-info"><p>LEXUS · 2025</p><h3>LX 600</h3><div class="specs"><span>3.5 V6</span><span>415 л.с.</span><span>AWD</span></div><div class="car-bottom"><strong>$79 000</strong><button data-modal="car" data-car="Lexus LX 600">Подробнее ↗</button></div></div>
+        </article>
+
+        <article class="car-card" data-brand="bmw" data-price="67000">
+          <div class="car-image image-x5"><span class="stock">В наличии</span></div>
+          <div class="car-info"><p>BMW · 2025</p><h3>X5 xDrive40i</h3><div class="specs"><span>3.0 I6</span><span>381 л.с.</span><span>xDrive</span></div><div class="car-bottom"><strong>$67 000</strong><button data-modal="car" data-car="BMW X5 xDrive40i">Подробнее ↗</button></div></div>
+        </article>
+
+        <article class="car-card" data-brand="mercedes" data-price="74000">
+          <div class="car-image image-g63"><span class="badge">ICON</span><span class="stock">В наличии</span></div>
+          <div class="car-info"><p>MERCEDES-BENZ · 2025</p><h3>G 63 AMG</h3><div class="specs"><span>4.0 V8</span><span>585 л.с.</span><span>4MATIC</span></div><div class="car-bottom"><strong>$74 000</strong><button data-modal="car" data-car="Mercedes-AMG G 63">Подробнее ↗</button></div></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults">По вашему фильтру автомобилей не найдено.</p>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-top">
+        <div><p class="eyebrow">02 / СЕРВИС</p><h2>Больше, чем<br><em>продажа.</em></h2></div>
+        <p class="section-description">Берём на себя весь путь — от выбора автомобиля до его доставки и дальнейшего обслуживания.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service"><span>01</span><div class="service-icon">◇</div><h3>Trade-in</h3><p>Оценим ваш автомобиль и зачтём его стоимость при покупке нового.</p><a href="#contacts">Узнать условия →</a></div>
+        <div class="service"><span>02</span><div class="service-icon">↗</div><h3>Доставка</h3><p>Организуем безопасную доставку автомобиля до вашего города.</p><a href="#contacts">Подробнее →</a></div>
+        <div class="service"><span>03</span><div class="service-icon">₽</div><h3>Финансирование</h3><p>Поможем подобрать удобный вариант оплаты и рассрочки.</p><a href="#contacts">Рассчитать →</a></div>
+        <div class="service"><span>04</span><div class="service-icon">✦</div><h3>Сервис</h3><p>Техническое обслуживание и оригинальные запчасти для вашего авто.</p><a href="#contacts">Записаться →</a></div>
+      </div>
+    </section>
+
+    <section class="feature">
+      <div class="feature-content">
+        <p class="eyebrow">PREMIUM EXPERIENCE</p>
+        <h2>Автомобиль должен<br>вызывать <em>эмоции.</em></h2>
+        <p>Приходите в AUTO ELITE, чтобы увидеть автомобиль вживую, почувствовать его характер и пройти тест-драйв.</p>
+        <button class="btn btn-primary" data-modal="callback">Записаться на визит ↗</button>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-top">
+        <div><p class="eyebrow">03 / О КОМПАНИИ</p><h2>Мы выбираем<br><em>качество.</em></h2></div>
+        <p class="section-description">AUTO ELITE — команда автомобильных экспертов. Мы ищем автомобили, которые сами хотели бы видеть в своём гараже.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-number">08<span>лет опыта</span></div>
+        <div class="about-copy"><p>Мы проверяем историю, техническое состояние и документы каждого автомобиля. Наша задача — сделать покупку автомобиля прозрачной и комфортной.</p><strong>«Ваш автомобиль. Ваши правила.»</strong></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacts">
+      <div>
+        <p class="eyebrow">04 / КОНТАКТЫ</p>
+        <h2>Найдём ваш<br><em>автомобиль.</em></h2>
+        <p>Оставьте заявку — наш менеджер свяжется с вами и поможет подобрать подходящий вариант.</p>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <input name="name" placeholder="Ваше имя" required>
+        <input name="phone" type="tel" placeholder="+992 XX XXX XX XX" required>
+        <select name="interest"><option>Выберите интерес</option><option>Покупка автомобиля</option><option>Trade-in</option><option>Тест-драйв</option><option>Финансирование</option></select>
+        <button class="btn btn-primary" type="submit">Отправить заявку ↗</button>
+        <small>Нажимая кнопку, вы соглашаетесь на обработку заявки.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo">AUTO <span>ELITE</span></a>
+    <p>Премиальный автосалон</p>
+    <div><a href="#catalog">Каталог</a><a href="#services">Услуги</a><a href="#contacts">Контакты</a></div>
+    <small>© 2026 AUTO ELITE. Все права защищены.</small>
+  </footer>
+
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <button class="modal-close">×</button>
+      <p class="eyebrow">AUTO ELITE</p>
+      <h2 id="modalTitle">Запись на консультацию</h2>
+      <p id="modalText">Оставьте контактные данные, и менеджер свяжется с вами.</p>
+      <form id="modalForm">
+        <input name="modalName" placeholder="Ваше имя" required>
+        <input name="modalPhone" type="tel" placeholder="Номер телефона" required>
+        <button class="btn btn-primary" type="submit">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast">Заявка отправлена. Менеджер свяжется с вами.</div>
+  <script src="script.js"></script>
+</body>
+</html>
